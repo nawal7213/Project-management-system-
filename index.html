@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management System</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Project Management System</h1>
+        <nav>
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#tasks">Tasks</a></li>
+                <li><a href="#reports">Reports</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <h2>Login</h2>
+        <form id="logiinForm">
+            <input type="email" id="email" placeholder="Enter Email" required>
+            <input type="password" id="password" placeholder="Enter Password" required>
+            <button type="submit">Login</button>
+        </form>
+        <p id="loginMessage"></p>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="dashboard">
+        <h2>Dashboard</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Projects</h3>
+                <p id="totalProjects">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed Tasks</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Tasks</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+        </div>
+    </section><!-- Project Section -->
+    <section id="projects" class="project-section">
+        <h2>Create Project</h2>
+
+        <form id="projectForm">
+            <input type="text" id="projectName" placeholder="Project Name" required>
+            <textarea id="projectDescription" placeholder="Project Description"></textarea>
+            <input type="date" id="startDate" required>
+            <input type="date" id="endDate" required>
+            <button type="submit">Add Project</button>
+        </form>
+
+        <div id="projectList"></div>
+    </section>
+
+    <!-- Task Section -->
+    <section id="tasks" class="task-section">
+        <h2>Task Management</h2>
+
+        <form id="taskForm">
+            <input type="text" id="taskName" placeholder="Task Name" required>
+            <input type="text" id="assignedUser" placeholder="Assigned User" required>
+            <input type="date" id="deadline" required>
+
+            <select id="taskStatus">
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+            </select>t
+
+            <button type="submit">Add Task</button>
+        </form>
+
+        <div id="taskList"></div>
+    </section>
+
+    <!-- Reports -->
+    <section id="reports" class="report-section">
+        <h2>Reports</h2>
+
+        <div class="report-box">
+            <p><strong>Completed Tasks:</strong> <span id="reportCompleted">0</span></p>
+            <p><strong>Pending Tasks:</strong> <span id="reportPending">0</span></p>
+            <p><strong>Project Progress:</strong> <span id="progressPercent">0%</span></p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
